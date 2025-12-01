@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up Page</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/login.css">
+
+   <script type="module" src="../js/api.js" defer></script>
+
+  <script type="module" src="../js/login.js" defer></script>
+
+</head>
+<body data-auth-mode="signup">
+  <button class="auth-theme-toggle" id="themeToggle"></button>
+  
+  <div class="auth-container">
+    <div class="auth-card">
+      <div class="auth-header">
+        <div class="auth-icon"><img src="../img/3dicons-tick-dynamic-color.png" ></div>
+        <h1>Create Account</h1>
+        <p>Sign up to start organizing your tasks</p>
+      </div>
+      
+      <div id="errorMessage" class="error-message"></div>
+      
+      <form id="authForm" class="auth-form">
+        <div class="form-group">
+          <label for="nameInput">Full Name</label>
+          <div class="input-wrapper">
+            <span class="input-icon"><img src="../img/woman.png" ></span>
+            <input 
+              type="text" 
+              id="nameInput" 
+              class="auth-input" 
+              placeholder="Enter your full name"
+              required
+              autocomplete="name"
+            >
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="emailInput">Email</label>
+          <div class="input-wrapper">
+            <span class="input-icon"><img src="../img/3dicons-mail-dynamic-color.png"></span>
+            <input 
+              type="email" 
+              id="emailInput" 
+              class="auth-input" 
+              placeholder="Enter your email"
+              required
+              autocomplete="email"
+            >
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="passwordInput">Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon"</span><img src="../img/padlock.png" class="lock-icon"></span>
+            <input 
+              type="password" 
+              id="passwordInput" 
+              class="auth-input" 
+              placeholder="Create a password (min. 6 characters)"
+              required
+              autocomplete="new-password"
+              minlength="6"
+            >
+            <button type="button" class="password-toggle" id="passwordToggle"><img src="../img/eye.svg" class="eye-icon"></button>
+          </div>
+        </div>
+        
+        <button type="submit" id="authButton" class="auth-button">Sign Up</button>
+      </form>
+      
+      <div class="divider">
+        <span>OR</span>
+      </div>
+      
+      <div class="social-auth">
+        <button class="social-button" title="Sign up with Google"><img src="../img/google.png" class="google-icon"></button>
+        <button class="social-button" title="Sign up with Apple"><img src="../img/apple (2).svg" class="apple-icon"></button>
+      </div>
+      
+      <div class="auth-footer">
+        <p>Already have an account? <a href="./login.html" id="toggleAuthLink">Log In</a></p>
+      </div>
+    </div>
+  </div>
+  
+  
+</body>
+</html>

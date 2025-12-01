@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task History</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/history.css">
+   <script type="module" src="../js/history.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="history-header">
+      <button class="back-button" id="backButton"><img src="../img/backward.svg" ></button>
+      <h1 class="history-title">Task History</h1>
+      <button class="theme-toggle" id="themeToggle"></button>
+    </div>
+    
+    <!-- Tabs -->
+    <div class="history-tabs">
+      <button class="history-tab active" data-tab="completed">
+        Completed <span class="tab-count">(0)</span>
+      </button>
+      <button class="history-tab" data-tab="overdue">
+        Overdue <span class="tab-count">(0)</span>
+      </button>
+    </div>
+    
+    
+    <div id="historyList" class="history-list">
+    
+    </div>
+  </div>
+  
+ 
+</body>
+</html>

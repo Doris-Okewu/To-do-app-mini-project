@@ -1,0 +1,149 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Light Mode Colors  */
+  --bg-primary: oklch(98% 0.01 240);
+  --bg-secondary: oklch(96% 0.01 240);
+  --bg-card: oklch(100% 0 0 / 0.7);
+  --bg-card-hover: oklch(100% 0 0 / 0.85);
+  
+  --text-primary: oklch(20% 0.02 240);
+  --text-secondary: oklch(50% 0.02 240);
+  --text-muted: oklch(65% 0.01 240);
+  
+  --accent-primary: oklch(60% 0.20 240);
+  --accent-hover: oklch(55% 0.22 240);
+  --accent-light: oklch(85% 0.10 240);
+  
+  --success: oklch(65% 0.18 145);
+  --error: oklch(60% 0.20 25);
+  --warning: oklch(70% 0.18 60);
+  
+  --border-light: oklch(90% 0.01 240);
+  --border-medium: oklch(85% 0.02 240);
+  
+  --shadow-sm: 0 2px 8px oklch(0% 0 0 / 0.08);
+  --shadow-md: 0 4px 16px oklch(0% 0 0 / 0.12);
+  --shadow-lg: 0 8px 32px oklch(0% 0 0 / 0.16);
+  
+  --gradient-primary: linear-gradient(135deg, oklch(70% 0.18 240) 0%, oklch(65% 0.20 280) 100%);
+  --gradient-card: linear-gradient(135deg, oklch(100% 0 0 / 0.8) 0%, oklch(98% 0.01 240 / 0.6) 100%);
+}
+
+[data-theme="dark mode"] {
+  /* Dark Mode Colors (OKLCH) */
+  --bg-primary: oklch(20% 0.02 240);
+  --bg-secondary: oklch(18% 0.02 240);
+  --bg-card: oklch(25% 0.02 240 / 0.7);
+  --bg-card-hover: oklch(28% 0.02 240 / 0.85);
+  
+  --text-primary: oklch(95% 0.01 240);
+  --text-secondary: oklch(75% 0.01 240);
+  --text-muted: oklch(60% 0.01 240);
+  
+  --accent-primary: oklch(70% 0.20 240);
+  --accent-hover: oklch(75% 0.22 240);
+  --accent-light: oklch(35% 0.10 240);
+  
+  --success: oklch(70% 0.18 145);
+  --error: oklch(65% 0.20 25);
+  --warning: oklch(75% 0.18 60);
+  
+  --border-light: oklch(30% 0.02 240);
+  --border-medium: oklch(35% 0.02 240);
+  
+  --shadow-sm: 0 2px 8px oklch(0% 0 0 / 0.3);
+  --shadow-md: 0 4px 16px oklch(0% 0 0 / 0.4);
+  --shadow-lg: 0 8px 32px oklch(0% 0 0 / 0.5);
+  
+  --gradient-primary: linear-gradient(135deg, oklch(60% 0.18 240) 0%, oklch(55% 0.20 280) 100%);
+  --gradient-card: linear-gradient(135deg, oklch(25% 0.02 240 / 0.8) 0%, oklch(22% 0.02 240 / 0.6) 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Oxanium', sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Typography */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+/* Glassmorphism Effect */
+.glass {
+  background: var(--gradient-card);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.fade-in {
+  animation: fadeIn 0.4s ease-out;
+}
+
+
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent-primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-hover);
+}

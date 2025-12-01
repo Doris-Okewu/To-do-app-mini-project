@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Page</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <script type="module" src="../js/main.js" defer></script>
+<script type="module" src="../js/api.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    
+    <div class="header">
+      <h1>Today's Tasks</h1>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle"></button>
+        <button class="icon-button" id="historyButton" title="View History"><img src="../img/icons8-activity-history-64.png" alt="History"></button>
+        <button class="icon-button" id="logoutButton" title="Logout"><img src="../img/icons8-logout-48.png" alt="Back to Dashboard"></button>
+      </div>
+    </div>
+    
+    
+    <div class="progress-card glass">
+      <div class="progress-header">
+        <h3>Daily Progress</h3>
+        <span class="progress-count" id="progressCount">0/0 Completed</span>
+      </div>
+      <div class="progress-bar-container">
+        <div class="progress-bar-fill" id="progressBarFill"></div>
+      </div>
+    </div>
+    
+    <!-- Filters -->
+    <div class="filters">
+      <button class="filter-button active" data-filter="all">All</button>
+      <button class="filter-button" data-filter="pending">Pending</button>
+      <button class="filter-button" data-filter="completed">Completed</button>
+    </div>
+    
+    <!-- Add Task Form -->
+    <div class="add-task-container">
+      <form id="addTaskForm" class="add-task-form">
+        <div class="input-group">
+          <label for="taskTitle" class="input-label">Task Title *</label>
+          <input 
+            type="text" 
+            id="taskTitle" 
+            class="task-input" 
+            placeholder="What needs to be done?"
+            required
+          >
+        </div>
+        
+        <div class="input-group">
+          <label for="taskDescription" class="input-label">Description (optional)</label>
+          <textarea 
+            id="taskDescription" 
+            class="task-input" 
+            placeholder="Add more details..."
+          ></textarea>
+        </div>
+        
+        <div class="form-row">
+          <div class="input-group">
+            <label for="taskDueDate" class="input-label">Due Date & Time (optional)</label>
+            <input 
+              type="datetime-local" 
+              id="taskDueDate" 
+              class="task-input"
+            >
+          </div>
+          
+          <button type="submit" class="submit-button">Add Task</button>
+        </div>
+      </form>
+    </div>
+    
+    <!-- Task List -->
+    <div class="task-list" id="taskList">
+    </div>
+  </div>
+  
+
+  
+  
+  <script>
+   
+  </script>
+</body>
+</html>
